@@ -18,6 +18,10 @@ public class ContactoService {
     public List<Contacto> list() {
         return this.contactoRepository.findAll();
     }
+    public Contacto delete(Contacto contacto) {
+        // TODO Auto-generated method stub
+        throw new UnsupportedOperationException("Unimplemented method 'delete'");
+    }
 
 
 }

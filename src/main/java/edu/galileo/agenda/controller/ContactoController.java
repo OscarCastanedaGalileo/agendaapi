@@ -2,6 +2,7 @@ package edu.galileo.agenda.controller;
 
 import java.util.List;
 
+import org.springframework.web.bind.annotation.DeleteMapping;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestBody;
@@ -25,6 +26,10 @@ public class ContactoController {
     @PostMapping
     public Contacto add(@RequestBody(required = true) Contacto contacto) {
         return this.contactoService.add(contacto);
+    }
+    @DeleteMapping
+    public Contacto delete(@RequestBody(required = true) Contacto contacto) {
+        return this.contactoService.delete(contacto);
     }
     
 
